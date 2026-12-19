@@ -1,0 +1,30 @@
+.home-page { display: flex; width: min(390px, calc(100% - 32px)); flex-direction: column; }
+.phone-topline { display: flex; min-height: 34px; align-items: center; justify-content: center; border-bottom: 1px solid var(--line); }
+.phone-topline .wordmark { font: 700 8px var(--body); letter-spacing: 0.02em; }
+.home-grid { display: grid; grid-template-columns: 1fr; gap: 7px; padding: 8px 0; }
+.tile-cream, .tile-sage, .tile-orange { position: relative; overflow: hidden; border-radius: 5px; color: var(--ink); }
+.home-hero { display: flex; min-height: 248px; align-items: center; padding: 22px 19px; background: var(--paper); }
+.hero-copy { position: relative; z-index: 2; width: 72%; }
+.home-hero h1 { margin: 0 0 9px; font: 900 39px/0.85 var(--heading); letter-spacing: 0; }
+.hero-description { max-width: 175px; margin: 12px 0 15px; color: #57554f; font-size: 9px; line-height: 1.5; }
+.apple-art { position: absolute; right: 2px; bottom: 0; width: 46%; height: 82%; background: url('/apple.png') center / contain no-repeat; }
+.menu-tile { display: flex; min-height: 156px; flex-direction: column; justify-content: space-between; padding: 13px 15px; border: 0; background: var(--sage); text-align: left; cursor: pointer; transition: transform 220ms var(--ease), background 220ms ease; }
+.menu-tile:hover { background: #c8dcdc; transform: translateY(-3px); }
+.tile-topline, .tile-bottom { display: flex; align-items: center; justify-content: space-between; font-size: 9px; font-weight: 700; letter-spacing: 0.07em; }
+.menu-title { font: 900 47px/0.8 var(--heading); letter-spacing: 0; }
+.tile-bottom { font-size: 10px; font-weight: 500; letter-spacing: 0; }
+.round-arrow { display: grid; width: 25px; height: 25px; place-items: center; border: 1px solid rgba(0, 0, 0, 0.45); border-radius: 50%; transition: transform 180ms ease; }
+.menu-tile:hover .round-arrow { transform: rotate(-45deg); }
+.order-hero { display: flex; min-height: 142px; flex-direction: column; align-items: flex-start; justify-content: center; padding: 17px 18px; background: var(--orange); }
+.order-hero .eyebrow { margin: 8px 0 10px; }
+.order-hero .eyebrow { margin: 0 0 7px; }
+.order-hero h2 { margin: 0 0 12px; font: 900 36px/0.82 var(--heading); }
+.order-hero .pill-button { min-width: 130px; min-height: 30px; }
+.order-sticker { position: absolute; top: 13px; right: 14px; display: flex; align-items: center; gap: 4px; font-size: 7px; font-weight: 800; line-height: 1.05; letter-spacing: 0.04em; }
+.site-footer { justify-content: center; padding: 8px 0 16px; font-size: 7px; }
+@media (max-width: 600px) {
+  .home-page { width: min(390px, calc(100% - 28px)); }
+  .home-hero { min-height: 236px; }
+  .menu-tile { min-height: 145px; }
+  .order-hero { min-height: 132px; }
+}

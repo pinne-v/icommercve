@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', 'Segoe UI', sans-serif;
+  color: #f4f1ea;
+  background: #000000;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --ink: #000000;
+  --paper: #f4f1ea;
+  --sage: #b8cfd1;
+  --lavender: #b8b4e3;
+  --orange: #e06c42;
+  --orange-light: #ee835b;
+  --white: #ffffff;
+  --muted: #8e8d89;
+  --line: rgba(244, 241, 234, 0.19);
+  --line-dark: rgba(0, 0, 0, 0.18);
+  --heading: 'Barlow Condensed', Impact, 'Arial Narrow', sans-serif;
+  --body: 'DM Sans', 'Segoe UI', sans-serif;
+  --content: 1180px;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: var(--ink); scroll-behavior: smooth; }
+body { min-width: 320px; min-height: 100vh; margin: 0; background: var(--ink); }
+body::before { position: fixed; z-index: 0; inset: 0; pointer-events: none; content: ''; opacity: 0.16; background-image: radial-gradient(rgba(244, 241, 234, 0.35) 0.55px, transparent 0.55px); background-size: 5px 5px; mask-image: linear-gradient(180deg, #000 0%, transparent 85%); }
+button, input, select, textarea { font: inherit; }
+button { color: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--sage); outline-offset: 3px; }
+button:disabled { cursor: not-allowed; opacity: 0.55; }
+a { color: inherit; }
+#root { position: relative; z-index: 1; min-height: 100vh; }
+.page-enter { width: min(var(--content), calc(100% - 64px)); min-height: 100vh; margin: 0 auto; animation: page-in 380ms var(--ease) both; }
+@keyframes page-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.site-topline, .subpage-header { display: flex; align-items: center; justify-content: space-between; min-height: 76px; border-bottom: 1px solid var(--line); }
+.wordmark { font-family: var(--heading); font-size: 21px; font-weight: 800; line-height: 1; text-decoration: none; letter-spacing: 0; }
+.wordmark span { margin-left: 2px; font: 500 9px var(--body); vertical-align: top; }
+.topline-note, .page-marker, .site-footer, .subpage-footer, .eyebrow { font-size: 9px; font-weight: 700; letter-spacing: 0.08em; }
+.topline-note { color: #a09f9a; }
+.topline-note i { margin: 0 7px; color: var(--orange); font-style: normal; }
+.page-marker { color: #8d8c88; }
+.icon-button { display: grid; width: 36px; height: 36px; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: transparent; cursor: pointer; transition: background 180ms ease, color 180ms ease, transform 180ms ease; }
+.icon-button:hover { color: var(--ink); background: var(--paper); transform: rotate(8deg); }
+.back-button:hover { color: var(--ink); }
+.eyebrow { margin: 0; }
+.pill-button { display: inline-flex; min-height: 38px; align-items: center; justify-content: center; gap: 12px; padding: 0 17px; border: 0; border-radius: 999px; font-size: 9px; font-weight: 800; letter-spacing: 0.06em; cursor: pointer; transition: transform 180ms var(--ease), box-shadow 180ms ease; }
+.pill-button:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16); }
+.pill-dark { color: var(--paper); background: var(--ink); }
+.pill-cream { color: var(--ink); background: var(--paper); }
+.pill-sage { color: var(--ink); background: var(--sage); }
+.pill-orange { color: var(--ink); background: var(--orange); }
+.site-footer, .subpage-footer { display: flex; justify-content: space-between; gap: 16px; padding: 18px 0 22px; color: #777671; }
+.subpage-footer { margin-top: 40px; border-top: 1px solid var(--line); }
+@media (max-width: 700px) {
+  .page-enter { width: min(100% - 36px, 520px); }
+  .site-topline, .subpage-header { min-height: 64px; }
+  .topline-note { display: none; }
+  .page-marker { font-size: 8px; }
+  .site-footer, .subpage-footer { flex-wrap: wrap; font-size: 8px; }
+  .site-footer span:nth-child(2), .subpage-footer span:nth-child(2) { display: none; }
+}

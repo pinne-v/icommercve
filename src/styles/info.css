@@ -1,0 +1,26 @@
+.info-page { display: flex; width: min(430px, calc(100% - 32px)); flex-direction: column; }
+.info-intro { position: relative; display: flex; min-height: 180px; align-items: center; overflow: hidden; margin: 10px 0 8px; padding: 17px; border-radius: 5px; color: var(--ink); background: var(--paper); }
+.info-intro .eyebrow { margin-bottom: 8px; color: #67645d; }
+.info-intro h1 { margin: 0; font: 900 44px/0.8 var(--heading); }
+.info-intro h1 span { color: #5b787c; }
+.info-lead { max-width: 190px; margin: 10px 0 0; color: #53514c; font-size: 9px; line-height: 1.5; }
+.info-apple { position: absolute; right: -9px; bottom: -7px; width: 43%; height: 92%; background: url('/apple.png') center / contain no-repeat; }
+.info-list { display: grid; gap: 5px; }
+.info-row { display: grid; grid-template-columns: 22px 30px minmax(0, 1fr) 22px; gap: 8px; align-items: start; padding: 11px 10px; border-radius: 4px; color: var(--ink); background: var(--sage); }
+.info-number { padding-top: 3px; color: #42595b; font-size: 8px; font-weight: 700; }
+.info-icon { display: grid; width: 27px; height: 27px; place-items: center; border: 1px solid rgba(0, 0, 0, 0.4); border-radius: 50%; }
+.info-row h2 { margin: 0 0 4px; font: 800 15px/1 var(--heading); letter-spacing: 0; }
+.info-row p { max-width: 330px; color: #3e4240; font-size: 9px; line-height: 1.5; }
+.info-row strong { color: var(--ink); font-weight: 800; }
+.info-link { display: grid; width: 23px; height: 23px; justify-self: end; place-items: center; border: 1px solid rgba(0, 0, 0, 0.45); border-radius: 50%; color: var(--ink); background: transparent; cursor: pointer; }
+.info-link:hover { color: var(--paper); background: var(--ink); }
+.info-bottom { display: flex; justify-content: space-between; align-items: center; padding: 13px 0 0; color: #8e8d88; font-size: 8px; font-weight: 700; letter-spacing: 0.06em; }
+.info-bottom .pill-button { min-height: 30px; font-size: 8px; }
+@media (max-width: 700px) {
+  .info-intro { min-height: 170px; }
+  .info-intro h1 { font-size: 42px; }
+  .info-row { grid-template-columns: 18px 26px minmax(0, 1fr) 20px; gap: 6px; }
+  .info-icon { width: 24px; height: 24px; }
+  .info-row h2 { font-size: 14px; }
+  .info-row p { font-size: 8px; }
+}
