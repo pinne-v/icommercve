@@ -55,7 +55,7 @@ export default function ReceiptPage({ navigate, receipt }: ReceiptPageProps) {
   const save = async () => {
     if (!receiptRef.current) return
     try {
-      const canvas = await html2canvas(receiptRef.current, { backgroundColor: '#ffffff', scale: 2, useCORS: true })
+      const canvas = await html2canvas(receiptRef.current, { backgroundColor: '#ffffff', scale: 4, useCORS: true })
       const link = document.createElement('a')
       link.download = `${data?.orderId ?? 'icommercve-struk'}.png`
       link.href = canvas.toDataURL('image/png')
